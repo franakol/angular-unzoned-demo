@@ -1,7 +1,11 @@
-<form [formGroup]="form" (ngSubmit)="addTask()">
-  <input formControlName="title" placeholder="New task…" />
-  <button type="submit" [disabled]="form.invalid">Add</button>
+<form (ngSubmit)="addTask()">
+  <input [formField]="taskForm.title" placeholder="New task…" />
+  <button type="submit">Add</button>
 </form>
+
+@if (taskForm.title().touched() && taskForm.title().invalid()) {
+  <p class="error">{{ taskForm.title().errors()[0].message }}</p>
+}
 
 @if (taskService.tasksResource.error()) {
   <p class="error">Something went wrong loading tasks.</p>
