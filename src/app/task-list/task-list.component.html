@@ -3,7 +3,9 @@
   <button type="submit" [disabled]="form.invalid">Add</button>
 </form>
 
-@if (taskService.loading()) {
+@if (taskService.tasksResource.error()) {
+  <p class="error">Something went wrong loading tasks.</p>
+} @else if (taskService.tasksResource.isLoading()) {
   <p>Loading…</p>
 }
 
