@@ -2,7 +2,7 @@
   "name": "angular-unzoned-demo",
   "version": "1.0.0",
   "private": true,
-  "description": "Companion repo for \"Angular, Unzoned\" (Google I/O Extended Kigali 2026) — one task-list app, rebuilt across five branches.",
+  "description": "Companion repo for \"Angular, Unzoned\" (Google I/O Extended Kigali 2026) \u2014 one task-list app, rebuilt across five branches.",
   "scripts": {
     "start": "ng serve",
     "build": "ng build",
@@ -17,8 +17,7 @@
     "@angular/platform-browser": "^22.0.0",
     "@angular/platform-browser-dynamic": "^22.0.0",
     "rxjs": "~7.8.0",
-    "tslib": "^2.6.0",
-    "zone.js": "~0.15.0"
+    "tslib": "^2.6.0"
   },
   "devDependencies": {
     "@angular/cli": "^22.0.0",
