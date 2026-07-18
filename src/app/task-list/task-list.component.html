@@ -1,0 +1,15 @@
+<form [formGroup]="form" (ngSubmit)="addTask()">
+  <input formControlName="title" placeholder="New task…" />
+  <button type="submit" [disabled]="form.invalid">Add</button>
+</form>
+
+<p *ngIf="loading">Loading…</p>
+
+<ul *ngIf="tasks$ | async as tasks">
+  <li *ngFor="let task of tasks; trackBy: trackById">
+    <label>
+      <input type="checkbox" [checked]="task.completed" (change)="toggle(task)" />
+      {{ task.title }}
+    </label>
+  </li>
+</ul>

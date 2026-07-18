@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+}
+body { margin: 2rem auto; max-width: 640px; padding: 0 1rem; }
+form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+input[type="text"], input:not([type]) { flex: 1; padding: 0.4rem; }
+ul { list-style: none; padding: 0; }
+li { padding: 0.4rem 0; }
+p.error { color: #c0392b; }

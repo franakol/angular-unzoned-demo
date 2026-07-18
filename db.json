@@ -1,0 +1,7 @@
+{
+  "tasks": [
+    { "id": 1, "title": "Prep slides for GDG Kigali", "completed": true },
+    { "id": 2, "title": "Rebuild demo app for Act 3", "completed": false },
+    { "id": 3, "title": "Record a fallback video just in case", "completed": false }
+  ]
+}
