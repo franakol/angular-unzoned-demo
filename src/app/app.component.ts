@@ -1,9 +1,12 @@
 import { Component } from '@angular/core';
+import { TaskListComponent } from './task-list/task-list.component';
 
 @Component({
   selector: 'app-root',
+  standalone: true,
+  imports: [TaskListComponent],
   templateUrl: './app.component.html',
 })
 export class AppComponent {
-  title = 'Angular, Unzoned — Classic (NgModules · Zone.js · RxJS forms)';
+  title = 'Angular, Unzoned — Signals + standalone components';
 }
